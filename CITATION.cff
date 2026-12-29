@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: Label-Free Segmentation of Endothelial Mitochondria in Live-Cell Holotomography via Fluorescence-Guided Annotation and nnU-Net"
+authors:
+  - given-names: Thi Anh Hong
+    family-names: Lam
+    affiliation: "Engineering Technology Program, San José State University"
+  - given-names: Juliette
+    family-names: Noyer
+    affiliation: "Department of Biomedical Engineering, San José State University"
+  - given-names: Armin
+    family-names: Moghadam
+    affiliation: "Engineering Technology Program, San José State University"
+  - given-names: Patrick
+    family-names: Jurney
+    affiliation: "Department of Biomedical Engineering, San José State University"
+license: Apache-2.0
+version: 1.0.0
+keywords:
+  - holotomography
+  - refractive index
+  - mitochondria
+  - segmentation
+  - nnU-Net
+  - endothelial cells

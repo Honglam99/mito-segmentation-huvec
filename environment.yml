@@ -1,0 +1,35 @@
+# Environment for both notebooks: nnUnet_models/nnUNet_mito_HUVEC.ipynb and
+# non_nnUnet_models/comparison_models_HUVEC.ipynb.
+# Tested on Windows 11 with an NVIDIA RTX 4090 Laptop GPU (CUDA 12.1).
+#
+#   conda env create -f environment.yml
+#   conda activate mito-nnunet-huvec
+#   python -m ipykernel install --user --name mito-nnunet-huvec
+#
+# Then select the "mito-nnunet-huvec" kernel in Jupyter.
+# For another CUDA version, change pytorch-cuda to match your driver (see pytorch.org).
+name: mito-nnunet-huvec
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - pytorch-cuda=12.1
+  - pip
+  - pip:
+      - nnunetv2==2.7.0
+      - monai==1.5.1
+      - segmentation-models-pytorch==0.5.0
+      - timm==1.0.21
+      - huggingface_hub==0.33.4
+      - safetensors==0.5.3
+      - numpy==1.26.4
+      - pandas==2.2.1
+      - scipy==1.15.3
+      - scikit-image==0.22.0
+      - pillow==12.1.0
+      - matplotlib==3.10.8
+      - ipykernel==6.29.5
